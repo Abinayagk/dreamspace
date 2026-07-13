@@ -4,7 +4,6 @@ import { Lightbulb, Palette, Users } from "lucide-react";
 function Home() {
   return (
     <>
-      {/* Hero Section */}
       <section className="hero">
         <div className="container hero-content">
 
