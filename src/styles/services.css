@@ -7,62 +7,42 @@
 
 .service-header{
     text-align:center;
-    margin-bottom:40px;
+    margin-bottom:35px;
 }
 
 .service-header span{
-    color:#B76E99;
-    font-weight:600;
+    color:#C684B7;
 }
 
 .service-header h1{
-    margin:20px 0;
+    margin:15px 0;
     color:#333;
-    font-size:42px;
 }
 
 .service-header p{
     color:#666;
-    max-width:700px;
-    margin:auto;
-    line-height:1.8;
 }
 
 .service-grid{
     display:grid;
     grid-template-columns:repeat(2,1fr);
-    gap:25px;
+    gap:20px;
 }
 
 .service-card{
-    background:white;
-    padding:30px;
-    border-radius:20px;
-    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    background:#fff;
+    padding:25px;
     text-align:center;
+    border-radius:15px;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
 }
 
 .service-card svg{
     color:#C684B7;
-    margin-bottom:15px;
-}
-
-.service-card h3{
-    margin-bottom:10px;
-}
-
-.service-card p{
-    color:#666;
 }
 
 @media(max-width:768px){
-
 .service-grid{
     grid-template-columns:1fr;
 }
-
-.service-header h1{
-    font-size:32px;
-}
-
 }
